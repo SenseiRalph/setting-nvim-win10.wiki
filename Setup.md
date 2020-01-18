@@ -16,6 +16,6 @@ This is for getting a Neovim GUI working on Windows 10 with your `init.vim` and 
 
 **Step 8**: Install the theme. Download the flattened theme (https://github.com/romainl/flattened) and paste `flattened-master` in the `bundle` folder. Rename the folder to `flattened`. (Note: I tried using the original solarized by Ethan Schoonover, but the colours always got back to the default ones. Also tried solarized8 to no avail.)
 
-**Step 9**: Setup your `init.vim`. Just follow the .vimrc instructions on the Vundle page. Then add `Plugin 'flattened'` to the Vundle part of your config. Finally, add `colorscheme flattened_dark` to your init.vim.
+**Step 9**: Setup your `init.vim`. Just follow the `.vimrc` instructions on the Vundle page. Then add `Plugin 'flattened'` to the Vundle part of your config. Finally, add `colorscheme flattened_dark` to your init.vim.
 
 You're done! Open your Neovim GUI and feast your eyes. If you encountered problems, you shouldn't be surprised. Mess around and try to find the culprit!
