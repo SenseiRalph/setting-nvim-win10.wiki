@@ -6,7 +6,7 @@ This is for getting a Neovim GUI working on Windows 10 with your `init.vim` and 
 
 **Step 3**: Install a Neovim GUI. I chose Fvim (https://github.com/yatli/fvim) among the many available. Recommended. (Note: first startup of this GUI might take a minute.)
 
-**Step 4**: Put your `init.vim` in C:\Users\yourname\AppData\Local\nvim. This is where Neovim looks for the config.
+**Step 4**: Put your `init.vim` in `C:\Users\yourname\AppData\Local\nvim`. This is where Neovim looks for the config.
 
 **Step 5**: Now you need to set a `%HOME%` environment variable. Go in your environment variables, and under the variables for your account, add `HOME` with the path of your choice.
 
