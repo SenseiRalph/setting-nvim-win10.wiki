@@ -1,6 +1,6 @@
 This is for getting a Neovim GUI working on Windows 10 with your `init.vim` and solarized theme. Tested on a PC and laptop. Your mileage may vary.
 
-**Step 1**: Install Chocolatey (https://chocolatey.org/install).
+**Step 1**: Install Chocolatey (https://docs.chocolatey.org/en-us/choco/setup).
 
 **Step 2**: Install Neovim from cmd as admin (https://github.com/neovim/neovim/wiki/Installing-Neovim).
 
